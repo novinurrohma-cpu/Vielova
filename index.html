@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Novi Eka Nurrohma | Children’s Book Illustrator</title>
+<meta name="claude:search" content="Landing page for Novi Eka Nurrohma, a children’s book illustrator and author with 6+ years of experience. Shows selected picture books, prices for spot, single-page and spread illustrations, the working process and contact links. Clean editorial look with a open-book hero. Similar to a freelance illustrator portfolio.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=DM+Sans:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#F7FAFA;--ink:#12343B;--muted:#4D6469;--card:#fff;--line:#D5E1E1;--accent:#B8402B;--sun:#F2B84B;--sage:#7FB59A;--sky:#8FB8D9;--plum:#8B6FA8;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E2227;--ink:#EAF3F3;--muted:#A5BDBF;--card:#15303A;--line:#27454F;--accent:#E0705A;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0E2227;--ink:#EAF3F3;--muted:#A5BDBF;--card:#15303A;--line:#27454F;--accent:#E0705A;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 "DM Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.15;margin:0}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:.85em 1.5em;border-radius:6px}
+.btn:hover{filter:brightness(1.1)}
+.btn.ghost{background:none;color:var(--ink);border:2px solid var(--ink)}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+nav b{font:400 1.2rem "Young Serif",serif}
+nav .links{display:flex;gap:22px;align-items:center}
+nav .links a:not(.btn){text-decoration:none;color:var(--muted);font-weight:500}
+nav .links a:not(.btn):hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:1fr 1.15fr;gap:40px;align-items:center;padding:64px 0}
+.hero h1{font-size:clamp(2.3rem,5vw,3.7rem)}
+.hero p{color:var(--muted);max-width:46ch;margin:20px 0 28px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.book{width:100%;height:auto;display:block}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0;border-block:1px solid var(--line)}
+.facts div{padding:22px 22px 22px 0}
+.facts b{display:block;font:400 1.5rem "Young Serif",serif}
+.facts span{color:var(--muted);font-size:.95rem}
+section{padding:72px 0}
+h2{font-size:clamp(1.7rem,3.6vw,2.4rem);margin-bottom:10px}
+.lead{color:var(--muted);max-width:58ch;margin:0 0 32px}
+.shelf{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:20px}
+.cover{aspect-ratio:3/4;border-radius:4px 10px 10px 4px;padding:16px 14px;display:flex;flex-direction:column;justify-content:space-between;color:#12343B;box-shadow:inset 7px 0 0 rgba(0,0,0,.14);margin:0}
+.cover b{font:400 1.2rem/1.15 "Young Serif",serif}
+.cover span{font-size:.82rem;font-weight:700}
+.prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.price{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:28px;display:flex;flex-direction:column;gap:8px}
+.price.pick{border:2px solid var(--accent)}
+.price h3{font-size:1.3rem}
+.price .n{font:400 2.6rem "Young Serif",serif}
+.price p{margin:0;color:var(--muted);flex:1}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:26px;counter-reset:s}
+.steps li{counter-increment:s;border-top:3px solid var(--ink);padding-top:14px}
+.steps li::before{content:"Step " counter(s);color:var(--muted);font-size:.9rem}
+.steps b{display:block;font:400 1.25rem "Young Serif",serif;margin:2px 0 4px}
+.steps span{color:var(--muted)}
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:40px}
+.about p{margin:0 0 14px;color:var(--muted)}
+.about dl{margin:0;border-top:1px solid var(--line)}
+.about dt{font-weight:700;padding-top:12px}
+.about dd{margin:0;padding-bottom:12px;border-bottom:1px solid var(--line);color:var(--muted)}
+.contact{background:var(--ink);color:var(--bg);border-radius:14px;padding:48px 32px;text-align:center}
+.contact p{margin:12px auto 24px;max-width:48ch;opacity:.85}
+.contact .row{justify-content:center}
+.contact .ghost{color:var(--bg);border-color:var(--bg)}
+footer{padding:28px 0;color:var(--muted);font-size:.92rem}
+@media (max-width:780px){.hero,.about{grid-template-columns:1fr}nav .links a:not(.btn){display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><b>Novi Eka Nurrohma</b><div class="links"><a href="#books">Books</a><a href="#pricing">Pricing</a><a href="#process">Process</a><a href="#about">About</a><a class="btn" href="https://www.fiverr.com/s/7jXpXay" target="_blank" rel="noopener">Hire on Fiverr</a></div></nav>
+
+<header class="hero">
+<div>
+<h1>Children’s book illustration, from first sketch to print-ready files</h1>
+<p>I’m Novi, an illustrator and author for picture books, board books and educational titles. I work with publishers and authors around the world.</p>
+<div class="row"><a class="btn" href="https://www.fiverr.com/s/7jXpXay" target="_blank" rel="noopener">Start a project</a><a class="btn ghost" href="#books">See my books</a></div>
+</div>
+<svg class="book" viewBox="0 0 560 380" role="img" aria-label="An open picture book. The left page shows lines of story text, the right page shows a small bear asleep under a yellow moon.">
+<ellipse cx="280" cy="350" rx="240" ry="14" fill="#12343B" opacity=".12"/>
+<path d="M280 40 Q150 10 30 50 V320 Q150 285 280 320Z" fill="#fff" stroke="#12343B" stroke-width="4" stroke-linejoin="round"/>
+<path d="M280 40 Q410 10 530 50 V320 Q410 285 280 320Z" fill="#BFD9EA" stroke="#12343B" stroke-width="4" stroke-linejoin="round"/>
+<g stroke="#12343B" stroke-width="5" stroke-linecap="round" opacity=".55"><path d="M70 110 H240M70 140 H225M70 170 H240M70 200 H200M70 250 H150"/></g>
+<circle cx="450" cy="105" r="30" fill="#F2B84B"/>
+<path d="M310 300 Q380 230 460 265 T530 250 V312 Q410 280 310 318Z" fill="#7FB59A"/>
+<g fill="#8B6A4F"><circle cx="388" cy="262" r="26"/><circle cx="368" cy="240" r="9"/><circle cx="408" cy="240" r="9"/><ellipse cx="440" cy="272" rx="30" ry="20"/></g>
+<path d="M380 258 q5 4 10 0 M398 258 q5 4 10 0" stroke="#12343B" stroke-width="3" fill="none" stroke-linecap="round"/>
+<g fill="#fff" opacity=".9"><circle cx="340" cy="90" r="3"/><circle cx="500" cy="170" r="3"/><circle cx="360" cy="150" r="2.5"/></g>
+</svg>
+</header>
+
+<div class="facts">
+<div><b>6+ years</b><span>illustrating for children’s publishers and authors</span></div>
+<div><b>Procreate &amp; InDesign</b><span>art and book layout in one workflow</span></div>
+<div><b>On Amazon</b><span>published titles you can look up today</span></div>
+</div>
+
+<section id="books">
+<h2>Selected books</h2>
+<p class="lead">A few of the titles I illustrated. Each one was drawn to fit its story, its age group and its printer.</p>
+<div class="shelf">
+<figure class="cover" style="background:#F2B84B"><b>Bear’s Big Sleep</b><span>Illustrator</span></figure>
+<figure class="cover" style="background:#E8A08F"><b>Don’t Wake Dragon</b><span>Illustrator</span></figure>
+<figure class="cover" style="background:#9FD0B5"><b>My Umrah Journey</b><span>Illustrator</span></figure>
+<figure class="cover" style="background:#8FB8D9"><b>Omar et Amina</b><span>Illustrator</span></figure>
+<figure class="cover" style="background:#C9B3E0"><b>Al Kindi: Ilmuwan Serba Bisa</b><span>Illustrator</span></figure>
+<figure class="cover" style="background:#F4D6A0"><b>Burung Apa Itu?</b><span>Illustrator</span></figure>
+</div>
+</section>
+
+<section id="pricing" style="border-top:1px solid var(--line)">
+<h2>Pricing</h2>
+<p class="lead">Fixed price per illustration, in US dollars. Ordering goes through Fiverr.</p>
+<div class="prices">
+<div class="price"><h3>Spot illustration</h3><div class="n">$25</div><p>A small character or object, without a full background.</p><a class="btn ghost" href="https://www.fiverr.com/s/7jXpXay" target="_blank" rel="noopener">Order a spot</a></div>
+<div class="price pick"><h3>Single page</h3><div class="n">$50</div><p>A full-page scene with characters and background.</p><a class="btn" href="https://www.fiverr.com/s/7jXpXay" target="_blank" rel="noopener">Order a page</a></div>
+<div class="price"><h3>Spread</h3><div class="n">$100</div><p>A scene across two facing pages, drawn for the gutter.</p><a class="btn ghost" href="https://www.fiverr.com/s/7jXpXay" target="_blank" rel="noopener">Order a spread</a></div>
+</div>
+<p class="lead" style="margin:24px 0 0">Illustrating a whole book? Message me with your page count and I will send a quote.</p>
+</section>
+
+<section id="process" style="border-top:1px solid var(--line)">
+<h2>How we work together</h2>
+<p class="lead">You approve each stage before I start the next, so there are no surprises at the end.</p>
+<ol class="steps">
+<li><b>Brief</b><span>You send the manuscript, age group and any reference images.</span></li>
+<li><b>Sketches</b><span>I draw rough layouts and characters for your feedback.</span></li>
+<li><b>Final art</b><span>I paint the approved sketches in full colour.</span></li>
+<li><b>Files</b><span>You receive print-ready files for your book.</span></li>
+</ol>
+</section>
+
+<section id="about" style="border-top:1px solid var(--line)">
+<div class="about">
+<div>
+<h2>About Novi</h2>
+<p>I create cute, colourful and engaging illustrations for picture books, board books and educational books. I also write my own stories.</p>
+<p>I draw in Procreate and lay out books in Adobe InDesign, so I can deliver art that is ready for your printer.</p>
+</div>
+<dl><dt>Based in</dt><dd>Indonesia, working with clients worldwide</dd><dt>Education</dt><dd>Language and Art Education, UPGRIS</dd><dt>Also</dt><dd>Author of Dadi Apa, Ya? and Rahasia Kamar Sasha</dd></dl>
+</div>
+</section>
+
+<div class="contact" id="contact">
+<h2>Have a story that needs pictures?</h2>
+<p>Tell me about your book. I reply with a plan and a price.</p>
+<div class="row"><a class="btn" href="https://www.fiverr.com/s/7jXpXay" target="_blank" rel="noopener">Order on Fiverr</a><a class="btn ghost" href="mailto:novinurrohma@gmail.com">Email Novi</a><a class="btn ghost" href="https://www.instagram.com/vielovaa/" target="_blank" rel="noopener">Instagram @vielovaa</a></div>
+</div>
+<footer>© 2026 Novi Eka Nurrohma</footer>
+</div>
+</body>
+</html>
